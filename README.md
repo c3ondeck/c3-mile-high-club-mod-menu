@@ -38,5 +38,5 @@ MIT (this repository's code only; the game belongs to its owners)
 Made by C3.
 
 ## Support
-If you like this mod, you can support C3 on Ko-fi:
+If you like this mod, you can support me on Ko-fi:
 [ko-fi.com/c3ondeck](https://ko-fi.com/c3ondeck)
